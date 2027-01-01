@@ -24,6 +24,8 @@ export const ROUTES = {
     about: '/about',
     contact: '/contact',
     privacy: '/privacy',
+    terms: '/terms',
+    processing: '/data-processing',
     admin: '/admin',
 } as const;
 

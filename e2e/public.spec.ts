@@ -6,7 +6,7 @@ import { ROUTES } from '@/lib/config';
 const settled = (page: Page) => page.waitForFunction(() => document.getAnimations().every(a => a.playState === 'finished'));
 
 // Add each page here as it lands.
-const PAGES = [ROUTES.home, ROUTES.contact, ROUTES.dealers, ROUTES.dashboard, ROUTES.about, ROUTES.privacy];
+const PAGES = [ROUTES.home, ROUTES.contact, ROUTES.dealers, ROUTES.dashboard, ROUTES.about, ROUTES.privacy, ROUTES.terms, ROUTES.processing];
 
 // Live site: skip Next's link prefetches (about 10 a page). Cloudflare's rate limit counts each as a page visit and blocks at 50 in 10 seconds
 test.beforeEach(async ({ page }) => {
