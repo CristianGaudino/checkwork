@@ -43,8 +43,8 @@ export const CONTACT_EMAIL = 'contact@checkwork.ie';
 /** The live demo dealer site (the checkwork-demo repo): a made-up dealer, safe to link and to try. */
 export const DEMO_URL = 'https://www.demo.checkwork.ie';
 
-/** TODO (issue #2): real registered company details. Empty values are not shown. */
-export const LEGAL = { companyName: 'Checkwork', companyNumber: '', registeredOffice: '' } as const;
+/** The registered company, as on the CRO. An Irish company must show these on its website. */
+export const LEGAL = { companyName: 'Jamjars Marketing Limited trading as Checkwork', companyNumber: '657695', registeredOffice: '3 Denny Street, Tralee, Co. Kerry, V92 TC6R' } as const;
 
 
 /**

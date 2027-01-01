@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { LegalPage, type LegalSection } from '@/components/LegalPage';
-import { CONTACT_EMAIL, ROUTES } from '@/lib/config';
+import { CONTACT_EMAIL, LEGAL, ROUTES } from '@/lib/config';
 import { pageMetadata } from '@/lib/metadata';
 
 export const metadata = pageMetadata({ title: 'Terms of service', description: 'The terms for a Checkwork website or dashboard.', path: '/terms' });
@@ -11,7 +11,7 @@ const link = 'text-accent-alt underline underline-offset-4';
 
 export default function Terms() {
     const sections: LegalSection[] = [
-        ['What these terms cover', 'These terms apply when a dealership takes a website, a dashboard or both from Checkwork. Your order says who the parties are, what you are taking, the price, how you pay, how long it runs and the notice needed to end it. Where the order says something different from these terms, the order counts. These terms are for businesses, not consumers.'],
+        ['What these terms cover', `These terms apply when a dealership takes a website, a dashboard or both from ${LEGAL.companyName}. Your order says who the parties are, what you are taking, the price, how you pay, how long it runs and the notice needed to end it. Where the order says something different from these terms, the order counts. These terms are for businesses, not consumers.`],
         ['What we provide', ['The parts named on your order, set up with you, then hosted and supported by us.', 'Only what is working when you sign, unless your order names something still to be built and when.', 'We may change how a part works, and will not take away something important to you without telling you first.']],
         ['What we need from you', ['The accounts and permissions we connect to, such as your listing site, Google Business Profile or WhatsApp Business number, and the right to let us use them.', 'Accurate information about your business and your cars.', 'Logins kept to your own staff, and removed when someone leaves.']],
         ['What you are responsible for', ['What you publish and send: your adverts, prices, photos and messages.', 'Your finance wording, warnings and representative examples, and any authorisation you need to offer or introduce finance.', 'Consent and other lawful grounds for contacting your own customers, and answering their data requests.', 'Your contracts with buyers, including warranties and consumer rights.']],
