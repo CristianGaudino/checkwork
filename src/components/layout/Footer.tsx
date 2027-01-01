@@ -29,7 +29,11 @@ export function Footer() {
                         {companyNumber && `. Registered in Ireland, company number ${companyNumber}`}
                         {registeredOffice && `. Registered office: ${registeredOffice}`}
                     </span>
-                    <Link href={ROUTES.privacy} className="hover:text-fg">Privacy</Link>
+                    <span className="flex flex-wrap gap-x-5 gap-y-2">
+                        <Link href={ROUTES.terms} className="hover:text-fg">Terms</Link>
+                        <Link href={ROUTES.processing} className="hover:text-fg">Data processing</Link>
+                        <Link href={ROUTES.privacy} className="hover:text-fg">Privacy</Link>
+                    </span>
                 </div>
             </Container>
         </footer>

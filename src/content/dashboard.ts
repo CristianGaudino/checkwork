@@ -10,7 +10,7 @@ export const FEATURES: readonly Feature[] = [
     {
         id: 'leads', title: 'Leads and follow-ups',
         text: [
-            'Every enquiry from your website, DoneDeal and CarsIreland lands here with the car and what they asked. Each one has an owner and a follow-up date, so nothing waits in someone’s inbox.',
+            'Every enquiry from your website lands here with the car and what they asked. Each one has an owner and a follow-up date, so nothing waits in someone’s inbox.',
             'Reply in one tap by call, email or WhatsApp, with a first reply already written: the car, its price and its link. Each morning, everyone gets an email of the follow-ups due.',
         ],
         src: shot('dash-leads'), alt: 'Demo dealer dashboard list of leads with their status and when they came in',
@@ -69,7 +69,7 @@ export const FEATURES: readonly Feature[] = [
 
 export const DASHBOARD_FAQS = [
     { q: 'Can we see it before we sign up?', a: 'Yes. We show you the dashboard on a call, with a made-up dealer and sample data.' },
-    { q: 'Do we need the website too?', a: 'No. The dashboard works on its own. Enquiries from DoneDeal and CarsIreland come into it, as well as those from a Checkwork website.' },
+    { q: 'Do we need the website too?', a: 'No. The dashboard works on its own for your stock, sales and customers. Enquiries from a Checkwork website come straight into it.' },
     { q: 'Who sees our margins?', a: 'Only the people you choose. Without the right role, costs and margins never reach their screen.' },
     { q: 'Does it work on a phone?', a: 'Yes. Add it to your home screen and it opens like an app, with notifications. On an iPhone this needs iOS 16.4 or later.' },
     { q: 'Will buyers get WhatsApp messages they did not ask for?', a: 'No. A buyer gets WhatsApp messages only if they ticked the box on the form. Otherwise they get an email, or your team is told to call.' },
