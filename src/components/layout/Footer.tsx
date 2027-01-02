@@ -24,11 +24,11 @@ export function Footer() {
                     </nav>
                 </div>
                 <div className="flex flex-wrap justify-between gap-3 border-t border-line pt-6">
-                    <span>
-                        © {new Date().getFullYear()} {companyName}
-                        {companyNumber && `. Registered in Ireland, company number ${companyNumber}`}
-                        {registeredOffice && `. Registered office: ${registeredOffice}`}
-                    </span>
+                    <div className="grid gap-1">
+                        <p>© {new Date().getFullYear()} {companyName}</p>
+                        <p>Registered in Ireland. Company number: {companyNumber}</p>
+                        <p>Registered office: {registeredOffice}</p>
+                    </div>
                     <span className="flex flex-wrap gap-x-5 gap-y-2">
                         <Link href={ROUTES.terms} className="hover:text-fg">Terms</Link>
                         <Link href={ROUTES.processing} className="hover:text-fg">Data processing</Link>

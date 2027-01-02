@@ -44,7 +44,7 @@ export const CONTACT_EMAIL = 'contact@checkwork.ie';
 export const DEMO_URL = 'https://www.demo.checkwork.ie';
 
 /** The registered company, as on the CRO. An Irish company must show these on its website. */
-export const LEGAL = { companyName: 'Jamjars Marketing Limited trading as Checkwork', companyNumber: '657695', registeredOffice: '3 Denny Street, Tralee, Co. Kerry, V92 TC6R' } as const;
+export const LEGAL = { companyName: 'Jamjars Marketing Limited t/a Checkwork', companyNumber: '657695', registeredOffice: '3 Denny Street, Tralee, Co. Kerry, V92 TC6R' } as const;
 
 
 /**
